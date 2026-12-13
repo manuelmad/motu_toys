@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Lleva el inventario de tu colección vintage de Masters of the Universe."
+    />
+    <title>El Archivo de Eternia · Colección MOTU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/index.css" />
+    <script type="module" src="src/index.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="El Archivo de Eternia, inicio">
+        <span class="wordmark-mark" aria-hidden="true">M</span>
+        <span>EL ARCHIVO <b>DE ETERNIA</b></span>
+      </a>
+      <span class="header-caption">CATÁLOGO DE COLECCIÓN · 1982—1988</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> TU COLECCIÓN, BAJO CONTROL</p>
+          <h1 id="page-title">Por el poder<br />de <em>Grayskull.</em></h1>
+          <p class="hero-description">
+            Un registro de las figuras, criaturas y tesoros de Eternia. Encuentra
+            tu próxima pieza y lleva la cuenta de lo que ya tienes.
+          </p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <span class="hero-star star-one">✦</span>
+          <span class="hero-star star-two">✦</span>
+          <div class="hero-sigil">
+            <span class="sigil-top">THE</span>
+            <span class="sigil-main">POWER</span>
+            <span class="sigil-bottom">IS YOURS</span>
+            <span class="sigil-spark">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="collection" aria-label="Inventario de la colección">
+        <div class="collection-heading">
+          <div>
+            <p class="eyebrow">EL INVENTARIO</p>
+            <h2>Explora la colección</h2>
+          </div>
+          <div class="collection-count" id="collection-count" aria-live="polite">
+            Cargando colección…
+          </div>
+        </div>
+
+        <div class="summary-panel" aria-live="polite">
+          <div class="summary-numbers">
+            <div>
+              <span class="summary-value" id="owned-count">—</span>
+              <span class="summary-label">EN TU COLECCIÓN</span>
+            </div>
+            <span class="summary-divider" aria-hidden="true"></span>
+            <div>
+              <span class="summary-value" id="missing-count">—</span>
+              <span class="summary-label">POR ENCONTRAR</span>
+            </div>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Progreso de colección">
+            <span class="progress-fill" id="progress-fill"></span>
+          </div>
+        </div>
+
+        <div class="wave-section">
+          <div class="section-label">
+            <span class="section-index">01</span>
+            <span>ELIGE UNA WAVE</span>
+          </div>
+          <div class="wave-filter" id="wave-filter" role="group" aria-label="Filtrar por año"></div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <label class="search-box">
+            <span class="visually-hidden">Buscar en la colección</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 4.5 4.5"></path>
+            </svg>
+            <input id="search-input" type="search" placeholder="Busca una figura…" autocomplete="off" />
+          </label>
+          <label class="select-box">
+            <span class="visually-hidden">Filtrar por categoría</span>
+            <select id="category-filter">
+              <option value="all">Todas las categorías</option>
+            </select>
+          </label>
+          <label class="select-box">
+            <span class="visually-hidden">Filtrar por propiedad</span>
+            <select id="owned-filter">
+              <option value="all">Toda la colección</option>
+              <option value="No">Por encontrar</option>
+              <option value="Yes">En mi colección</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="catalog-status" class="catalog-status" role="status"></div>
+        <div id="toy-grid" class="toy-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#">
+        <span class="wordmark-mark" aria-hidden="true">M</span>
+        <span>EL ARCHIVO <b>DE ETERNIA</b></span>
+      </a>
+      <p>Un homenaje a las aventuras de Eternia · 1982—1988</p>
+    </footer>
+  </body>
+</html>
